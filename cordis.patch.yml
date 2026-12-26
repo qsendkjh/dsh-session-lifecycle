@@ -1,0 +1,9 @@
+# dsh-session-lifecycle bundle patch.
+#
+# host half: session teardown/restore, trash index, handoff, tools, HTTP API.
+# client half: session-row menu entries and the trash panel in the sidebar footer.
+- insert:
+    - id: dsh-session-lifecycle
+      name: "dsh-session-lifecycle"
+      config:
+        retentionDays: 7
